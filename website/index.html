@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Profile | Dr. Alex Morgan</title>
+    <style>
+        :root {
+            --primary-color: #003366;
+            --secondary-color: #0056b3;
+            --text-dark: #333333;
+            --bg-light: #f4f6f9;
+            --accent-color: #e67e22;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 0; color: var(--text-dark); background: var(--bg-light); }
+        header { background: var(--primary-color); color: white; padding: 50px 20px; text-align: center; }
+        .header-container { max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+        @media (min-width: 600px) { .header-container { flex-direction: row; text-align: left; } }
+        .profile-img { width: 150px; height: 150px; border-radius: 50%; border: 4px solid white; object-fit: cover; background: #ccc; }
+        .header-text h1 { margin: 0; font-size: 2.5em; }
+        .header-text p { margin: 5px 0 15px; font-size: 1.2em; opacity: 0.9; }
+        .btn-container { display: flex; gap: 10px; flex-wrap: wrap; }
+        .btn { display: inline-block; padding: 8px 16px; background: white; color: var(--primary-color); text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 0.9em; transition: 0.3s; }
+        .btn:hover { background: #e0e0e0; }
+        .container { max-width: 1000px; margin: 30px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .grid { display: grid; grid-template-columns: 1fr; gap: 30px; }
+        @media (min-width: 768px) { .grid { grid-template-columns: 2fr 1fr; } }
+        h2 { color: var(--primary-color); border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 0; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 12px; }
+        .contact-sidebar { background: #f8fafc; padding: 20px; border-radius: 6px; border: 1px solid #e2e8f0; height: fit-content; }
+        .contact-item { margin-bottom: 15px; font-size: 0.95em; }
+        .contact-item strong { color: var(--primary-color); display: block; }
+        .notes-card { background: #fff; border-left: 4px solid var(--accent-color); padding: 15px; margin-bottom: 15px; border-radius: 0 6px 6px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .course-tag { display: inline-block; background: #eef2f7; color: var(--primary-color); font-size: 0.8em; font-weight: bold; padding: 2px 8px; border-radius: 4px; margin-bottom: 5px; }
+        .download-link { color: var(--secondary-color); text-decoration: none; font-weight: 500; }
+        .download-link:hover { text-decoration: underline; }
+        .file-type { font-size: 0.85em; color: #666; margin-left: 5px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <!-- ⬇️ The image source is now pointed to your images/photo.jpg file with lazy loading enabled -->
+            <img src="images/photo.jpg" alt="Dr. Alex Morgan" class="profile-img" loading="lazy">
+            <div class="header-text">
+                <h1>Dr. Alex Morgan</h1>
+                <p>Professor of Computer Science & Engineering</p>
+                <div class="btn-container">
+                    <a href="#" class="btn">📄 Download CV</a>
+                    <a href="#" class="btn">🎓 Google Scholar</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="grid">
+            <div class="main-content">
+                <h2>Biography</h2>
+                <p>Dr. Alex Morgan joined the university faculty in 2018. They received their Ph.D. from Stanford University and have published over 30 research papers in top-tier journals.</p>
+                <h2>Student Resources & Lecture Notes</h2>
+                <p>Students can download the latest study materials, lecture slides, and syllabus updates below:</p>
+                <div class="notes-card">
+                    <span class="course-tag">CS 101: Intro to Programming</span><br>
+                    <a href="#" class="download-link">⬇️ Lecture 1: Introduction to Python Variables</a>
+                    <span class="file-type">(PDF - 1.2 MB)</span>
+                </div>
+                <div class="notes-card">
+                    <span class="course-tag">CS 402: Advanced AI</span><br>
+                    <a href="#" class="download-link">⬇️ Chapter 3: Neural Networks Architecture Slides</a>
+                    <span class="file-type">(PPTX - 4.5 MB)</span>
+                </div>
+            </div>
+            <div class="contact-sidebar">
+                <h2>Contact Info</h2>
+                <div class="contact-item"><strong>📧 Email</strong><a href="mailto:alex.morgan@university.edu">alex.morgan@university.edu</a></div>
+                <div class="contact-item"><strong>🏢 Office Hours</strong>Mon/Wed 2:00 PM - 4:00 PM</div>
+                <div class="contact-item"><strong>📍 Location</strong>Tech Building, Room 404</div>
+                <div class="contact-item"><strong>📢 Notice Board</strong><span style="color: var(--accent-color); font-weight: bold;">Midterm exams start on October 12th!</span></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
